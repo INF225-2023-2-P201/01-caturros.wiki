@@ -1,4 +1,4 @@
-## Se pretende que el sistema sea capaz de:
+Se pretende que el sistema sea capaz de:
 
 * Permitir a los usuarios definir intenciones en lenguaje natural para la gestión de red.
 
