@@ -9,6 +9,8 @@ Página de inicio del proyecto gestionado por Caturros.
 ## Páginas
 * [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Objetivos-del-proyecto)
 * [Actores Relevantes](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Actores-Relevantes)
+* [Requisitos Funcionales](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Requisitos-Funcionales)
+* [Requisitos Extra-funcionales](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Requisitos-Extrafuncionales)
 * [Riesgos](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Riesgos)
 * [Modelo de Dominio](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Modelo-de-dominio)
 ## Sprints
