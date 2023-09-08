@@ -10,5 +10,6 @@ Página de inicio del proyecto gestionado por Caturros.
 * [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Objetivos-del-proyecto)
 * [Actores Relevantes](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Actores-Relevantes)
 * [Riesgos](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Riesgos)
+* [Modelo de Dominio](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Modelo-de-dominio)
 ## Sprints
 * [Sprint #1](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Sprint-%231)
