@@ -20,4 +20,4 @@ Página de inicio del proyecto gestionado por Caturros.
 ## Sprints
 
 * [Sprint #1](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Sprint-%231)
-* [Sprint #2](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Sprint-%231)
+* [Sprint #2](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Sprint-%232)
