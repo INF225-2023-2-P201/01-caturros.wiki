@@ -1,8 +1,10 @@
-Sprint #2 centrado en la historia de usuario 5 "Acciones sobre los objetos de red"
+Sprint #2 centrado en la historia de usuario 6 "[Crear Base de Datos](https://github.com/INF225-2023-2-P201/01-caturros/issues/6)"
 ## Tareas
-### Parte 1: Recepción de las intenciones.
-* El administrador de la capa de red recibe las intenciones ejecutables del usuario.
-### Parte 2: Aplicación de cambios.
-* Se analiza lo que plantean las intenciones.
-* El administrador realiza los cambios pedidos en los objetos de red.
+### Parte 1: Configuración de la Base de Datos.
+* Configurar la base de datos para almacenar palabras y sus respectivas transcripciones.
+### Parte 2: Llenado de la Base de Datos con datos iniciales.
+* Ingresar datos iniciales de palabras y sus transcripciones en la base de datos.
+### Parte 3: Obtención de Datos desde la Base de Datos.
+* Crear consultas SQL o métodos de acceso a la base de datos.
+* Probar y verificar la obtención de datos.
 ## Resultados
