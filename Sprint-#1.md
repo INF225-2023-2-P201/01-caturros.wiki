@@ -10,6 +10,6 @@ Sprint #1 centrado en la historia de usuario 4 "Descomposición a las intencione
 * Tenemos que establecer las instrucciones en un formato legible para el agente de la capa de red.
 * Para terminar, hay que enviar las ejecuciones al Agente de la capa de red, para que sean ejecutadas.
 ## Resultados
-*En el Sprint 1 hicimos 2 archivos que se llaman main.py e intenciones.py.
-*El archivo main.py utiliza la librería nltk, la cual etiqueta las partes del discurso de cada palabra en la frase, y se guardan en un diccionario las Acciones, Objetos y Adjetivos.
-*El archivo intenciones.py 
+* En el Sprint 1 hicimos 2 archivos que se llaman main.py e intenciones.py.
+* El archivo main.py utiliza la librería nltk, la cual etiqueta las partes del discurso de cada palabra en la frase, y se guardan en un diccionario las Acciones, Objetos y Adjetivos.
+* El archivo intenciones.py 
