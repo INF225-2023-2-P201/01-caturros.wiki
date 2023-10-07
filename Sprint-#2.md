@@ -8,3 +8,8 @@ Sprint #2 centrado en la historia de usuario 6 "[Crear Base de Datos](https://gi
 * Crear consultas SQL o métodos de acceso a la base de datos.
 * Probar y verificar la obtención de datos.
 ## Resultados
+* La base de datos fue creada y llenada con éxito.
+* La bbd cuenta con una tabla de 3 columnas: id, intención y cisco.
+* ID es la PK y es incrementativa.
+* intención es la palabra en cuestión.
+* cisco es su conversión a cisco packet tracer, pero en este momento se encuentra NULL.
