@@ -14,3 +14,4 @@ Sprint #2 centrado en la historia de usuario 1 "[Automatizaci처n de configuraci�
 * ID es la PK y es incrementativa.
 * intenci처n es la palabra en cuesti처n.
 * cisco es su conversi처n a cisco packet tracer, pero en este momento se encuentra NULL.
+* Creamos un archivo bdd.py que se encarga de realizar la conexi처n y revisar los elementos de la tabla.
