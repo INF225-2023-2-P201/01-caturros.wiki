@@ -1,4 +1,4 @@
-Sprint #2 centrado en la historia de usuario 6 "[Crear Base de Datos](https://github.com/INF225-2023-2-P201/01-caturros/issues/6)"
+Sprint #2 centrado en la historia de usuario 1 "[Automatización de configuración](https://github.com/INF225-2023-2-P201/01-caturros/issues/1)"
 ## Tareas
 ### Parte 1: Configuración de la Base de Datos.
 * Configurar la base de datos para almacenar palabras y sus respectivas transcripciones.
