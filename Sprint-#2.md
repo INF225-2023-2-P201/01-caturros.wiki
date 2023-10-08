@@ -9,6 +9,7 @@ Sprint #2 centrado en la historia de usuario 6 "[Crear Base de Datos](https://gi
 * Probar y verificar la obtención de datos.
 ## Resultados
 * La base de datos fue creada y llenada con éxito.
+* Agregamos 50 elementos a la base de datos.
 * La bbd cuenta con una tabla de 3 columnas: id, intención y cisco.
 * ID es la PK y es incrementativa.
 * intención es la palabra en cuestión.
