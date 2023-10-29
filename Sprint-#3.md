@@ -13,3 +13,4 @@ Sprint #3 centrado en la historia de usuario 5 ["Acciones sobre los objetos de r
 * La red cisco opera correctamente y permite comandos.
 * Cambiamos los datos almacenados en nuestra BDD, ahora cuentan con un equivalente en cisco y son intenciones que podrían ser ejecutables.
 * Realizamos cambios en nuestro código python para empezar a adaptar las intenciones.
+* (https://www.youtube.com/watch?v=Mr7GJP_TreA)
