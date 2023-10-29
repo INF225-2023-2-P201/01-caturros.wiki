@@ -8,3 +8,8 @@ Sprint #3 centrado en la historia de usuario 5 ["Acciones sobre los objetos de r
 * Se analiza lo que plantean las intenciones.
 * El administrador realiza los cambios pedidos en los objetos de red.
 ## Resultados
+* Creamos la siguiente red en cisco:
+![image](https://github.com/INF225-2023-2-P201/01-caturros/assets/119144460/eae8f22c-2df1-47f1-9e57-27421a59fb49)
+* La red cisco opera correctamente y permite comandos.
+* Cambiamos los datos almacenados en nuestra BDD, ahora cuentan con un equivalente en cisco y son intenciones que podrían ser ejecutables.
+* Realizamos cambios en nuestro código python para empezar a adaptar las intenciones.
