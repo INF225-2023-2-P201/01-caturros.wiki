@@ -1,10 +1,10 @@
-Sprint #4 centrado en la historia de usuario ? ["?"](link)
+Sprint #4 centrado en la historia de usuario [2](https://github.com/INF225-2023-2-P201/01-caturros/issues/2)
 ## Tareas
-### Parte 1: 
+### Parte 1: Conexión Python y Cisco
+* Conectar Python con Cisco para poder ejecutar comandos
 
-### Parte 2: 
-
-### Parte 3:
+### Parte 2: Implementación de la funcionalidad de prohibición de rutas
+* Desarrollar el código necesario para el bloqueo de las rutas que circulan por los nodos seleccionados
 
 
 ## Resultados
