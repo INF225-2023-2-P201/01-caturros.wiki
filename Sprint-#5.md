@@ -3,5 +3,3 @@ Sprint #5 centrado en la historia de usuario 3 ["Enrutar nodos"](https://github.
 ### Parte 1:
 ### Parte 2:
 ### Parte 3:
-
-## Resultados
