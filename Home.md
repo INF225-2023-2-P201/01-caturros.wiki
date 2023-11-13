@@ -27,4 +27,4 @@ Página de inicio del proyecto gestionado por Caturros.
 
 ## APIs
 * [Página Web](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Página-Web)
-*[Video en la página](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Video-web)
+* [Video en la página](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Video-web)
