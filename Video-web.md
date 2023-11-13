@@ -1,1 +1,1 @@
-Nuestra segunda API es la inclusión de un video demostrativo directamente de youtube a nuestra pagina
+Nuestra segunda API cumple la función de una muestra visual de como usar la pagina para los nuevos usuarios, esta se hizo mediante la inclusión de un video demostrativo directamente de youtube que se permite reproducir directamente en nuestra web.
