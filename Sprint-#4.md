@@ -7,5 +7,5 @@ Sprint #4 centrado en la historia de usuario 2 ["Prohibir enrutamiento de nodos"
 * Desarrollar el código necesario para el bloqueo de las rutas que circulan por los nodos seleccionados
 
 ## Resultados
-* Creamos la siguiente api web que funcione como interfaz para que el usuario interactúe con la red:
+* Creamos la siguiente api web que funciona como interfaz para que el usuario interactúe con la red:
 ![image](https://github.com/INF225-2023-2-P201/01-caturros/assets/143219853/805003af-b6c3-4fe3-adbd-8ed830aac78f)
