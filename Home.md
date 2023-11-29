@@ -31,4 +31,4 @@ Página de inicio del proyecto gestionado por Caturros.
 * [Login](https://github.com/INF225-2023-2-P201/01-caturros/wiki/login)
 
 ## Restrospectiva
-*Restrospectiva
+* Restrospectiva
