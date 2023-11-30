@@ -31,8 +31,8 @@ Página de inicio del proyecto gestionado por Caturros.
 * [Login](https://github.com/INF225-2023-2-P201/01-caturros/wiki/login)
 
 ## Testeo de API´s
-* [API 1 y 2](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Página-Web)
-* [API 3](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Página-Web)
+* [API 1 y 2](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Testeo-API-1-y-2)
+* [API 3](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Testeo-API-3)
 
 ## Restrospectiva
 * [Restrospectiva](https://github.com/INF225-2023-2-P201/01-caturros/wiki/Restrospectiva)
